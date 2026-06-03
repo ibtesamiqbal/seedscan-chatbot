@@ -1,0 +1,18 @@
+# SeedScan V8 — Pinned Dependencies for Python 3.10 + CUDA 12.1
+# ================================================================
+# INSTALL PyTorch FIRST (not listed here — requires --index-url flag):
+#   pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu121
+# ================================================================
+
+transformers==4.46.0
+peft==0.13.0
+bitsandbytes==0.45.0
+datasets==3.1.0
+accelerate==1.1.0
+trl==0.12.0
+matplotlib==3.9.0
+seaborn==0.13.2
+scikit-learn==1.5.0
+numpy==1.26.4
+google-genai==0.3.0
+python-dotenv==1.0.1

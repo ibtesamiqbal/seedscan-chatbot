@@ -1,0 +1,22 @@
+# Models
+model/
+*.safetensors
+*.gguf
+
+# Environment variables (CRITICAL)
+.env
+Data Generation/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+Scripts/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Evaluation results
+complete_eval_results.txt
